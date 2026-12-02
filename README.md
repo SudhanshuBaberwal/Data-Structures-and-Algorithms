@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0137-single-number-ii) |
 | [0189-rotate-array](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0189-rotate-array) |
+| [0213-house-robber-ii](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0215-kth-largest-element-in-an-array) |
 | [0260-single-number-iii](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0287-find-the-duplicate-number) |
@@ -302,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0032-longest-valid-parentheses) |
 | [0070-climbing-stairs](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0070-climbing-stairs) |
+| [0213-house-robber-ii](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0213-house-robber-ii) |
 | [0509-fibonacci-number](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0740-delete-and-earn](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0740-delete-and-earn) |
