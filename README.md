@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0456-132-pattern](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0456-132-pattern) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0494-target-sum](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0494-target-sum) |
 | [0704-binary-search](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0704-binary-search) |
 | [0740-delete-and-earn](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0740-delete-and-earn) |
 | [0973-k-closest-points-to-origin](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0973-k-closest-points-to-origin) |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0032-longest-valid-parentheses) |
 | [0070-climbing-stairs](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0070-climbing-stairs) |
 | [0213-house-robber-ii](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0213-house-robber-ii) |
+| [0494-target-sum](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0740-delete-and-earn](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0740-delete-and-earn) |
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0301-remove-invalid-parentheses) |
+| [0494-target-sum](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0494-target-sum) |
 | [0784-letter-case-permutation](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0784-letter-case-permutation) |
 ## Recursion
 |  |
@@ -574,4 +577,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0347-top-k-frequent-elements) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
