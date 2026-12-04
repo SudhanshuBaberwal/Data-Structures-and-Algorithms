@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0011-container-with-most-water) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0039-combination-sum](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0046-permutations) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0011-container-with-most-water) |
 | [0061-rotate-list](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0061-rotate-list) |
 | [0086-partition-list](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0086-partition-list) |
 | [0125-valid-palindrome](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0125-valid-palindrome) |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0011-container-with-most-water) |
 | [0678-valid-parenthesis-string](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0767-reorganize-string](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0767-reorganize-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0921-minimum-add-to-make-parentheses-valid) |
