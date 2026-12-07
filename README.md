@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0456-132-pattern](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0456-132-pattern) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0494-target-sum](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0494-target-sum) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0704-binary-search) |
 | [0740-delete-and-earn](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0740-delete-and-earn) |
 | [0973-k-closest-points-to-origin](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0973-k-closest-points-to-origin) |
@@ -314,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0509-fibonacci-number) |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0740-delete-and-earn](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0740-delete-and-earn) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -429,10 +431,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Segment Tree
 |  |
 | ------- |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Divide and Conquer
@@ -594,4 +598,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0494-target-sum) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0673-number-of-longest-increasing-subsequence](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0673-number-of-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
