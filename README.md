@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0347-top-k-frequent-elements) |
+| [0354-russian-doll-envelopes](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0368-largest-divisible-subset) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0222-count-complete-tree-nodes](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0222-count-complete-tree-nodes) |
 | [0287-find-the-duplicate-number](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0287-find-the-duplicate-number) |
+| [0354-russian-doll-envelopes](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0354-russian-doll-envelopes) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0441-arranging-coins](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0441-arranging-coins) |
 | [0456-132-pattern](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0456-132-pattern) |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0347-top-k-frequent-elements) |
+| [0354-russian-doll-envelopes](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0368-largest-divisible-subset) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -320,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0032-longest-valid-parentheses) |
 | [0070-climbing-stairs](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0070-climbing-stairs) |
 | [0213-house-robber-ii](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0213-house-robber-ii) |
+| [0354-russian-doll-envelopes](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0354-russian-doll-envelopes) |
 | [0368-largest-divisible-subset](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0368-largest-divisible-subset) |
 | [0416-partition-equal-subset-sum](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0494-target-sum) |
@@ -611,6 +615,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Longest Increasing Subsequence
 |  |
 | ------- |
+| [0354-russian-doll-envelopes](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0354-russian-doll-envelopes) |
 | [0646-maximum-length-of-pair-chain](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0646-maximum-length-of-pair-chain) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0673-number-of-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
