@@ -677,4 +677,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/1859-sorting-the-sentence) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/SudhanshuBaberwal/Data-Structures-and-Algorithms/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
